@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      Notes — SUDHARSAN
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="premium.css">
+    <link rel="stylesheet" href="blog.css">
+  </head>
+  <body class="sub">
+    <header class="site-header">
+      <a class="wordmark" href="index.html">
+        <img class="brand-logo" src="backlogo.png" alt="">
+        <span>SUDHARSAN</span>
+      </a>
+      <nav>
+        <a href="index.html">
+          HOME
+        </a>
+        <a href="index.html#work">
+          WORK
+        </a>
+        <a href="index.html#about">
+          ABOUT
+        </a>
+        <a href="index.html#services">
+          SERVICES
+        </a>
+        <a href="blog.html">
+          BLOG
+        </a>
+        <a href="gallery.html">
+          GALLERY
+        </a>
+      </nav>
+      <a class="header-cta" href="index.html#contact">
+        LET'S TALK ↗
+      </a>
+    </header>
+    <section class="subpage-hero blog-hero" id="top">
+      <div class="blog-hero-copy">
+        <span class="eyebrow">THOUGHTS, PROCESS &amp; INSPIRATION</span>
+        <h1>
+          Little<br />
+          <em>notes.</em>
+        </h1>
+        <p>
+          A space for design thoughts, creative process, references and things worth sharing.
+        </p>
+      </div>
+      <div class="blog-hero-art">
+        <img src="blogsdesign.png" alt="Sudharsan's blog page displayed on a desktop monitor" />
+      </div>
+    </section>
+
+      <!-- Blog List & Filter Pills -->
+      <main class="blog-list" id="notes" aria-label="Blog articles">
+        <div class="blog-filters" role="tablist" aria-label="Filter notes by topic">
+          <button type="button" class="blog-filter is-active" data-filter="all" role="tab" aria-selected="true">
+            ALL NOTES
+          </button>
+          <button type="button" class="blog-filter" data-filter="process" role="tab" aria-selected="false">
+            DESIGN PROCESS
+          </button>
+          <button type="button" class="blog-filter" data-filter="typography" role="tab" aria-selected="false">
+            TYPOGRAPHY
+          </button>
+          <button type="button" class="blog-filter" data-filter="creative" role="tab" aria-selected="false">
+            CREATIVE LIFE
+          </button>
+        </div>
+
+        <div class="blog-cards">
+          <!-- Article 1 -->
+          <article class="blog-card" data-category="process" data-article="ideas" tabindex="0" role="button" aria-label="Read: Where good ideas begin">
+            <div class="blog-card-media">
+              <img
+                src="article1.jpg"
+                alt="Notebook and pen on a desk for sketching design ideas"
+                onerror="this.src='https://placehold.co/600x400/e4eaef/25232b?text=Design+Process'"
+              />
+            </div>
+            <div class="blog-card-body">
+              <small>DESIGN PROCESS &middot; 5 MIN READ</small>
+              <h2>Where good ideas begin</h2>
+              <p>A few thoughts on curiosity, collecting references and finding the first spark.</p>
+            </div>
+            <span class="blog-card-arrow" aria-hidden="true">↗</span>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="blog-card" data-category="typography" data-article="type" tabindex="0" role="button" aria-label="Read: Type has a personality">
+            <div class="blog-card-media">
+              <img
+                src="fontschoose.png"
+                alt="Editorial typography layout and print details"
+                onerror="this.src='https://placehold.co/600x400/f7e6e4/25232b?text=Typography'"
+              />
+            </div>
+            <div class="blog-card-body">
+              <small>TYPOGRAPHY &middot; 4 MIN READ</small>
+              <h2>Type has a personality</h2>
+              <p>How typography can shift the mood, voice and character of a visual identity.</p>
+            </div>
+            <span class="blog-card-arrow" aria-hidden="true">↗</span>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="blog-card" data-category="creative" data-article="experiment" tabindex="0" role="button" aria-label="Read: Making room to experiment">
+            <div class="blog-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=600&q=85"
+                alt="Creative workspace with laptop and design materials"
+                onerror="this.src='https://placehold.co/600x400/e4eaef/25232b?text=Creative+Life'"
+              />
+            </div>
+            <div class="blog-card-body">
+              <small>CREATIVE LIFE &middot; 3 MIN READ</small>
+              <h2>Making room to experiment</h2>
+              <p>Why playful exploration belongs in every designer's process.</p>
+            </div>
+            <span class="blog-card-arrow" aria-hidden="true">↗</span>
+          </article>
+        </div>
+      </main>
+    <footer style="padding:25px 9vw;margin:0">
+      <a class="wordmark" href="index.html">
+        SUDHARSAN
+        <span>
+        </span>
+      </a>
+      <span>
+        DESIGNED WITH INTENTION © 2026
+      </span>
+      <a href="index.html#contact">
+        START A PROJECT ↗
+      </a>
+    </footer>
+    <div class="reader-backdrop" id="readerBackdrop" aria-hidden="true">
+        <div class="reader-drawer" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+          <div class="reader-topbar">
+            <button type="button" class="reader-back-btn" id="readerClose">
+              ← Back to all notes
+            </button>
+            <span class="eyebrow" id="readerTopCategory">NOTE</span>
+          </div>
+
+          <div class="reader-content">
+            <div class="reader-meta">
+              <span class="reader-badge" id="readerBadge">DESIGN PROCESS</span>
+              <span id="readerReadTime">5 MIN READ</span>
+            </div>
+
+            <h2 class="reader-title" id="readerTitle">Where good ideas begin</h2>
+            <img class="reader-cover" id="readerCover" src="" alt="" />
+            <div class="reader-article" id="readerBody"></div>
+
+            <div class="reader-signoff">
+              <span class="reader-author">Written by Sudharsan &middot; Visual Designer</span>
+              <button type="button" class="reader-back-btn" id="readerCloseBottom">
+                Close note ✕
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+<script>
+(function () {
+      // Sample Article Content written in Sudharsan's voice (design + brand strategy)
+      const ARTICLES = {
+        ideas: {
+          category: "DESIGN PROCESS",
+          readTime: "5 MIN READ",
+          title: "Where good ideas begin",
+          image: "article1.jpg",
+          alt: "Notebook and pen on a desk for sketching design ideas",
+          body: `
+            <p>Most strong visual identities do not start inside Photoshop or Canva—they start with paying closer attention to everyday details. A printed menu, the spacing on a street poster, or the tone a brand uses to greet its audience can spark a direction before a single artboard is opened.</p>
+            <blockquote>Good design is rarely accidental. It is what happens when curiosity meets a clear brand objective.</blockquote>
+            <h3>Collect with intention</h3>
+            <p>Instead of saving random screenshots, I group references by <em>why</em> they work: hierarchy, contrast, emotional warmth, or pacing. Looking at a brief through both a visual and marketing lens helps filter out trendy noise quickly.</p>
+            <p>When it is time to sketch, those collected cues turn into a focused visual story—one that feels intentional, memorable, and unmistakably tailored to the brand.</p>
+          `
+        },
+        type: {
+          category: "TYPOGRAPHY",
+          readTime: "4 MIN READ",
+          title: "Type has a personality",
+          image: "fontschoose.png",
+          alt: "Editorial typography layout and print details",
+          body: `
+            <p>Before anyone reads your message, they <em>feel</em> the typeface. A tight, heavy geometric headline speaks with confidence and urgency; a crisp monospace label signals craft, order, and editorial calm.</p>
+            <blockquote>Choosing a font is choosing the tone of voice your brand walks into the room with.</blockquote>
+            <h3>Pairing for contrast and clarity</h3>
+            <p>In social campaigns and brand systems, I love pairing a bold display face with a quiet, legible body font. That contrast does two jobs at once: it stops the scroll immediately and makes the actual story effortless to read on mobile.</p>
+            <p>When typography carries real personality, you need fewer decorative tricks—the words themselves become the strongest visual element on the canvas.</p>
+          `
+        },
+        experiment: {
+          category: "CREATIVE LIFE",
+          readTime: "3 MIN READ",
+          title: "Making room to experiment",
+          image: "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=900&q=85",
+          alt: "Creative workspace with laptop and design materials",
+          body: `
+            <p>Client work thrives on structure, deadlines, and measurable outcomes. Yet the freshest layouts often come from small, unhurried experiments—testing an unexpected color pairing, flipping grid proportions, or remixing a poster style just to see what happens.</p>
+            <blockquote>Playful exploration keeps your visual instincts sharp when real briefs arrive.</blockquote>
+            <h3>Turning play into practical systems</h3>
+            <p>Not every experiment becomes a finished project, and that is the point. Trying ten rough ideas in an hour teaches you faster than polishing one safe concept all day. When a brand needs something bold and impossible to ignore, that creative library is already ready to go.</p>
+          `
+        }
+      };
+
+      // Mobile Navigation Toggle
+      const menuToggle = document.getElementById("menuToggle");
+      const siteNav = document.getElementById("siteNav");
+      if (menuToggle && siteNav) {
+        menuToggle.addEventListener("click", () => {
+          const isOpen = siteNav.classList.toggle("is-open");
+          menuToggle.setAttribute("aria-expanded", String(isOpen));
+          menuToggle.textContent = isOpen ? "✕" : "☰";
+        });
+      }
+
+      // Topic Filter Pills
+      const filterButtons = Array.from(document.querySelectorAll(".blog-filter"));
+      const cards = Array.from(document.querySelectorAll(".blog-card"));
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const selected = btn.dataset.filter;
+
+          filterButtons.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle("is-active", active);
+            b.setAttribute("aria-selected", String(active));
+          });
+
+          cards.forEach((card) => {
+            const match = selected === "all" || card.dataset.category === selected;
+            card.classList.toggle("is-hidden", !match);
+          });
+        });
+      });
+
+      // Slide-Over Article Reader
+      const backdrop = document.getElementById("readerBackdrop");
+      const closeTop = document.getElementById("readerClose");
+      const closeBottom = document.getElementById("readerCloseBottom");
+      const readerTopCategory = document.getElementById("readerTopCategory");
+      const readerBadge = document.getElementById("readerBadge");
+      const readerReadTime = document.getElementById("readerReadTime");
+      const readerTitle = document.getElementById("readerTitle");
+      const readerCover = document.getElementById("readerCover");
+      const readerBody = document.getElementById("readerBody");
+
+      function openArticle(key) {
+        const data = ARTICLES[key];
+        if (!data) return;
+
+        readerTopCategory.textContent = data.category;
+        readerBadge.textContent = data.category;
+        readerReadTime.textContent = data.readTime;
+        readerTitle.textContent = data.title;
+        readerCover.src = data.image;
+        readerCover.alt = data.alt;
+        readerBody.innerHTML = data.body;
+
+        backdrop.classList.add("is-open");
+        backdrop.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeArticle() {
+        backdrop.classList.remove("is-open");
+        backdrop.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      }
+
+      cards.forEach((card) => {
+        card.addEventListener("click", () => openArticle(card.dataset.article));
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openArticle(card.dataset.article);
+          }
+        });
+      });
+
+      closeTop.addEventListener("click", closeArticle);
+      closeBottom.addEventListener("click", closeArticle);
+      backdrop.addEventListener("click", (e) => {
+        if (e.target === backdrop) closeArticle();
+      });
+
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && backdrop.classList.contains("is-open")) {
+          closeArticle();
+        }
+      });
+    })();
+    </script>
+        <script src="motion.js">
+    </script>
+  </body>
+</html>
